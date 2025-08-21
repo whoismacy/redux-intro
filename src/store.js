@@ -44,3 +44,5 @@ store.dispatch({
   load: { amount: 20_000, purpose: "Buy a refurbished PlayStation." },
 });
 console.log(store.getState());
+store.dispatch({ type: "account/payLoan" });
+console.log(store.getState());
