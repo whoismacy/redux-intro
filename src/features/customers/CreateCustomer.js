@@ -9,7 +9,7 @@ function Customer() {
 
   function handleClick() {
     if (!fullName || !nationalId) return;
-    dispatch(createCustomer(fullName, nationalId));
+    dispatch(createCustomer(fullName, nationalId, new Date().toISOString()));
     setFullName("");
     setNationalId("");
   }
